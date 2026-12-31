@@ -83,3 +83,15 @@ où $\gamma = \frac{1}{\sqrt{1 - v^2/c^2}}$
 ## Licence
 
 MIT License - Voir le fichier LICENSE
+
+<!-- kuro-docs:start -->
+## Project snapshot â€” auto-synced
+
+- **Version** : `0.1.0` (`.release-please-manifest.json`)
+- **Stack** : Source
+- **Commandes** : `pytest`
+- **Docs** : [docs/README.md](docs/README.md) Â· [CHANGELOG.md](CHANGELOG.md)
+- **DerniÃ¨re release** : aucun tag pour l'instant
+- **Dernier changement** : docs: update README with comprehensive documentation and French translations (2026-03-09)
+
+<!-- kuro-docs:end -->
